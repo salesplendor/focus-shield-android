@@ -126,7 +126,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun renderBlocklist() {
         val domains = ShieldPrefs.getBlockedDomains(this).sorted()
-        blocklistText.text = domains.joinToString("
-") { "• $it" }
+blocklistText.text = domains.joinToString("\n") { "• $it" }
+
     }
 }

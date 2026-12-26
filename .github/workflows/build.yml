@@ -21,6 +21,12 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Enable AndroidX
+        working-directory: focus-shield-android-apk-starter/focus-shield-android
+        run: |
+          echo "android.useAndroidX=true" > gradle.properties
+          echo "android.enableJetifier=true" >> gradle.properties
+
       - name: Build Debug APK
         working-directory: focus-shield-android-apk-starter/focus-shield-android
         run: gradle assembleDebug

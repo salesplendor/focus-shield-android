@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.FocusShield" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#3D6B59</item>
+        <item name="android:statusBarColor">#1E2421</item>
+    </style>
+</resources>
